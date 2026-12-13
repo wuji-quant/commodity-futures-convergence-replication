@@ -1,0 +1,6 @@
+variant,label,n_obs,tau_hat,jump_at_tau,f_stat,p_boot,lr_lo,lr_hi,delta_bic
+L2a,Confirmation only,3971,1.8497,0.4284,4.584,0.3606,0.0895,2.0232,3.69
+L2a_VFR,Confirmation + VFR,3620,1.8558,0.6113,7.661,0.0809,0.0882,2.0047,0.52
+L2a_OI,Confirmation + OI,3634,1.8493,0.6138,8.9,0.0659,0.1532,2.0232,-0.72
+L2a_HOL,Confirmation + holiday,3832,1.7188,0.3689,4.803,0.3516,0.0934,2.0309,3.44
+L2b,Confirmation + all gates,3191,1.7761,0.7483,13.283,0.01,1.5139,2.0186,-5.23

@@ -1,0 +1,13 @@
+# Replication package dependencies (Python 3.14; verified on CPython 3.14.7).
+# Install with: python -m pip install -r requirements.txt
+# No network access is required to run the package: all data are bundled under sample_data/.
+# NOTE: statsmodels is intentionally NOT required. Every econometric routine used by the
+#       manuscript (Newey-West / Driscoll-Kraay HAC, White Reality Check, Hansen SPA,
+#       Ledoit-Wolf Sharpe-difference bootstrap, Deflated Sharpe Ratio, panel FE) is
+#       implemented directly on numpy/scipy/pandas in src/.
+numpy==2.5.4
+pandas==3.0.6
+scipy==1.18.1
+matplotlib==3.11.2
+pyarrow==26.0.0
+tabulate==0.10.0

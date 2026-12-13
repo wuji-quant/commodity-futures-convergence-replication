@@ -1,0 +1,116 @@
+{
+  "alpha_two_sided": 0.05,
+  "target_power": 0.8,
+  "z_sum": 2.8016,
+  "trading_days": 1426,
+  "years": 5.844262295081967,
+  "portfolio": [
+    {
+      "object": "portfolio",
+      "specification": "Legacy Roll-24M",
+      "track": "EW",
+      "n": 1426,
+      "years": 5.844262295081967,
+      "observed_sharpe": 0.7393711153053113,
+      "skew": 1.0278189340077004,
+      "kurtosis_raw": 18.885360198008893,
+      "normal_mde_sharpe": 1.159294057617855,
+      "normal_implied_power_two_sided": 0.4313493052931522,
+      "nonnormal_mde_sharpe": 1.1293743955047828,
+      "nonnormal_implied_power_two_sided": 0.4453478774588363,
+      "nonnormal_implied_psr": 0.9657985599586728
+    },
+    {
+      "object": "portfolio",
+      "specification": "Legacy Roll-24M",
+      "track": "VT10",
+      "n": 1426,
+      "years": 5.844262295081967,
+      "observed_sharpe": 0.7871896792569288,
+      "skew": 0.9800437777215524,
+      "kurtosis_raw": 18.076329538384282,
+      "normal_mde_sharpe": 1.159294057617855,
+      "normal_implied_power_two_sided": 0.47708680812396553,
+      "nonnormal_mde_sharpe": 1.1307802607840505,
+      "nonnormal_implied_power_two_sided": 0.4921307739588797,
+      "nonnormal_implied_psr": 0.973817259997573
+    },
+    {
+      "object": "portfolio",
+      "specification": "Headline LSO Roll-24M",
+      "track": "EW",
+      "n": 1426,
+      "years": 5.844262295081967,
+      "observed_sharpe": 0.8703363901375124,
+      "skew": 0.8716882258179984,
+      "kurtosis_raw": 20.683074662323474,
+      "normal_mde_sharpe": 1.159294057617855,
+      "normal_implied_power_two_sided": 0.5570088057814861,
+      "nonnormal_mde_sharpe": 1.137411923149612,
+      "nonnormal_implied_power_two_sided": 0.5711457653830261,
+      "nonnormal_implied_psr": 0.9837903893134534
+    },
+    {
+      "object": "portfolio",
+      "specification": "Headline LSO Roll-24M",
+      "track": "VT10",
+      "n": 1426,
+      "years": 5.844262295081967,
+      "observed_sharpe": 0.9444462076324954,
+      "skew": 1.0686369397169924,
+      "kurtosis_raw": 16.903600262049036,
+      "normal_mde_sharpe": 1.159294057617855,
+      "normal_implied_power_two_sided": 0.6264458517886263,
+      "nonnormal_mde_sharpe": 1.1261338962250294,
+      "nonnormal_implied_power_two_sided": 0.6487086395339084,
+      "nonnormal_implied_psr": 0.9904039245931041
+    }
+  ],
+  "trades": [
+    {
+      "object": "trade",
+      "specification": "Legacy Roll-24M",
+      "n": 69,
+      "observed_mean_trade_return": 0.008183667736330632,
+      "sample_sd_trade_return": 0.04093414013684385,
+      "mde_mean_trade_return": 0.013805980492186972,
+      "observed_over_mde": 0.5927625162850189,
+      "implied_power_two_sided_nct": 0.37361153378629025
+    },
+    {
+      "object": "trade",
+      "specification": "Headline LSO Roll-24M",
+      "n": 63,
+      "observed_mean_trade_return": 0.010573619352368939,
+      "sample_sd_trade_return": 0.040576597286826464,
+      "mde_mean_trade_return": 0.014322257535866816,
+      "observed_over_mde": 0.7382648528620387,
+      "implied_power_two_sided_nct": 0.5304278258677373
+    }
+  ],
+  "panel": [
+    {
+      "object": "panel",
+      "specification": "Legacy self-inclusive",
+      "horizon": "4H h=8",
+      "observed_beta_pp": 1.011,
+      "dk_se_pp": 0.373,
+      "se_source": "published Table 2 DK SE",
+      "mde_panel_pp": 1.0449968,
+      "observed_over_mde": 0.967467077411146,
+      "implied_power_two_sided_normal": 0.7735222164604083
+    },
+    {
+      "object": "panel",
+      "specification": "Headline strict LSO",
+      "horizon": "4H h=8",
+      "observed_beta_pp": 0.764,
+      "dk_se_pp": 0.37322911577918905,
+      "se_source": "arithmetic from published beta=0.764 and DK t=2.047",
+      "mde_panel_pp": 1.0456386907669761,
+      "observed_over_mde": 0.730653912050257,
+      "implied_power_two_sided_normal": 0.5347093098583771
+    }
+  ],
+  "method_note": "Normal MDE uses z(0.975)+z(0.80)=2.8016. Nonnormal portfolio MDE solves two-sided power=0.80 using the Bailey--Lopez de Prado skewness/raw-kurtosis Sharpe standard-error adjustment; PSR is reported separately. LSO DK SE is beta/t because the compact table does not print a separate SE column."
+}

@@ -1,0 +1,27 @@
+{
+  "status": "PASS",
+  "mht_families": {
+    "Family_A_K7": 7,
+    "Family_A_H1_core_K4": 4,
+    "Family_B_K16": 16,
+    "Family_C_K12": 12
+  },
+  "mht_methods_per_family": 4,
+  "B": 2000,
+  "full_reestimation_validations": 16,
+  "horse_model_horizon_fits": 48,
+  "horse_all_designs_full_rank": true,
+  "daily_M6_aliases_verified": true,
+  "decomposition_identities_verified": true,
+  "hardening_numeric_identity_vs_pre_tail_fix": true,
+  "hardening_numeric_differences": [],
+  "daily_close_source_audit": {
+    "method": "one entire tail(1) row per product/date after sorting by time_idx/half_id; no column-wise NaN skipping",
+    "rows": 7648,
+    "missing_source_rows": 0,
+    "source_half_id_counts": {
+      "1": 7648
+    }
+  },
+  "protected_integrity": "PASS in both formal outputs"
+}

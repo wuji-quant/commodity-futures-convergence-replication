@@ -1,0 +1,1 @@
+"""Packaged smoke-test namespace."""
